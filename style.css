@@ -1,0 +1,235 @@
+
+body {
+    background-color: #102D35;
+    font-family: Arial, sans-serif;
+    color: #F2F7F5;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #315860;
+    padding-bottom: 25px;
+}
+
+.small-title {
+    color: #58C9A5;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+h1 {
+    color: #FFFFFF;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.subtitle {
+    color: #AFC5C0;
+    font-size: 13px;
+}
+
+.header-icon {
+    width: 65px;
+    height: 65px;
+    border: 2px solid #58C9A5;
+    color: #58C9A5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    font-weight: bold;
+    border-radius: 50%;
+}
+
+/* Sections */
+
+.form-section,
+.students-section,
+.mercy-section {
+    background-color: #1B4148;
+    padding: 25px;
+    border-radius: 5px;
+    border-top: 3px solid #58C9A5;
+}
+
+.students-section {
+    border-top-color: #D8A85E;
+}
+
+.mercy-section {
+    border-top-color: #58C9A5;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.section-heading h3 {
+    color: #FFFFFF;
+    font-size: 19px;
+    margin: 0;
+}
+
+.number {
+    color: #58C9A5;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Form */
+
+.form-label {
+    color: #D8E8E3;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #102D35;
+    color: white;
+    border: 1px solid #42636A;
+    border-radius: 4px;
+    padding: 12px;
+}
+
+.form-control::placeholder {
+    color: #829A95;
+}
+
+.form-control:focus {
+    background-color: #102D35;
+    color: white;
+    border-color: #58C9A5;
+    box-shadow: none;
+}
+
+.grades-heading {
+    display: flex;
+    justify-content: space-between;
+    color: #58C9A5;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.grades-heading small {
+    color: #AFC5C0;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+/* Buttons */
+
+.add-btn {
+    background-color: #58C9A5;
+    color: #102D35;
+    border-radius: 4px;
+    padding: 12px;
+    font-weight: bold;
+    border: none;
+}
+
+.add-btn:hover {
+    background-color: #43B18E;
+    color: #102D35;
+}
+
+.mercy-btn {
+    background-color: #D8A85E;
+    color: #26342F;
+    border-radius: 4px;
+    padding: 11px 22px;
+    font-weight: bold;
+    border: none;
+}
+
+.mercy-btn:hover {
+    background-color: #C79449;
+    color: #26342F;
+}
+
+/* Student Items */
+
+.student-item {
+    background-color: #28535A;
+    border-left: 3px solid #58C9A5;
+    padding: 16px;
+    margin-bottom: 12px;
+    border-radius: 3px;
+    color: white;
+}
+
+.student-item p {
+    margin: 5px 0;
+}
+
+.empty-text {
+    color: #AFC5C0;
+    text-align: center;
+    padding: 25px;
+    border: 1px dashed #527078;
+}
+
+/* Report */
+
+.report-box {
+    background-color: #28535A;
+    border-left: 3px solid #D8A85E;
+    padding: 20px;
+    color: white;
+}
+
+.report-box h4 {
+    color: #58C9A5;
+    margin-bottom: 15px;
+}
+
+.report-box li {
+    margin-bottom: 8px;
+}
+
+.report-average {
+    color: #58C9A5;
+    font-size: 19px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.alert-danger {
+    border-radius: 4px;
+}
+
+/* Footer */
+
+footer {
+    color: #829A95;
+    text-align: center;
+    margin-top: 45px;
+    padding: 15px;
+    font-size: 12px;
+}
+
+@media (max-width: 576px) {
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .form-section,
+    .students-section,
+    .mercy-section {
+        padding: 18px;
+    }
+
+    .header-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+}
